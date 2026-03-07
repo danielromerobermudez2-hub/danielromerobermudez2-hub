@@ -8,3 +8,7 @@
 <div>
     <p> Programador en formación | Aprendiendo Java y lógica de programación | Construyendo proyectos para mejorar mis habilidades y crecer como desarrollador </p>
 </div>
+<div>
+     <img width="60" src="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.shutterstock.com%2Fes%2Fimage-illustration%2Fcolombia-flag-made-colored-abstract-silk-1774553759&ved=0CBYQjRxqFwoTCPC9vqLgjJMDFQAAAAAdAAAAABAI&opi=89978449"">
+</div>
+
